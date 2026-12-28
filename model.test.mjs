@@ -1,4 +1,5 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {normalize,blank,completion} from './model.mjs';
-test('validates saved data and derives completion',()=>{assert.deepEqual(normalize(null),blank());const state=normalize({name:'Demo',notes:'Idea',tasks:[{id:'a',text:'Task',done:true},{id:'b',text:'Next',done:false},null]});assert.equal(state.tasks.length,2);assert.deepEqual(completion(state.tasks),{done:1,total:2,percent:50});assert.equal(completion([]).percent,0);});
+import {normalize,blank,completion,arrange,githubIssue} from './model.mjs';
+test('migrates older tasks and derives completion',()=>{assert.deepEqual(normalize(null),blank());const state=normalize({name:'Demo',notes:'Idea',tasks:[{id:'a',text:'Task',done:true},{id:'b',text:'Next',done:false},null]});assert.equal(state.tasks.length,2);assert.equal(state.tasks[0].priority,'normal');assert.deepEqual(completion(state.tasks),{done:1,total:2,percent:50});});
+test('filters overdue open tasks and accepts only public issue-shaped GitHub HTTPS links',()=>{const tasks=normalize({tasks:[{id:'a',text:'Task',done:false,due:'2025-01-01',priority:'high'},{id:'b',text:'Next',done:true,due:'2025-01-02'}]}).tasks;assert.equal(arrange(tasks,{filter:'overdue',today:'2025-02-01'}).length,1);assert.equal(githubIssue('https://github.com/a/b/issues/42'),'https://github.com/a/b/issues/42');assert.equal(githubIssue('https://github.com.evil.example/a/b/issues/42'),'');assert.equal(githubIssue('javascript:alert(1)'),'');});
