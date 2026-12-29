@@ -6,7 +6,7 @@
   <p><a href="https://mil1n.github.io/apps/project-board/">Открыть Dev Center →</a> · <a href="https://mil1n.github.io/desktop/">MIL1N OS</a> · <a href="#запуск">Запуск локально</a></p>
 </div>
 
-![Панель Dev Center: публичные репозитории, активность и планы](docs/screenshots/dev-overview.webp)
+![Панель Dev Center: публичные репозитории, активность и планы](docs/screenshots/gallery-overview.webp)
 
 Dev Center — рабочая область разработчика. Вместо отдельного списка дел здесь можно следить за публичными репозиториями Mil1n, вести **личный план развития каждого проекта** и видеть общий roadmap. Приложение не требует аккаунта, API-токена, сервера или сборки.
 
@@ -24,15 +24,23 @@ Dev Center — рабочая область разработчика. Вмес�
 
 ## Интерфейс
 
-| Каталог | Kanban |
+| Каталог репозиториев | Kanban |
 | :---: | :---: |
-| <img src="docs/screenshots/dev-repos.webp" alt="Каталог репозиториев" width="440"> | <img src="docs/screenshots/dev-kanban.webp" alt="Доска Calculator с тремя колонками" width="440"> |
+| <a href="docs/screenshots/gallery-repos.webp"><img src="docs/screenshots/gallery-repos.webp" alt="Каталог репозиториев" width="440"></a> | <a href="docs/screenshots/gallery-board.webp"><img src="docs/screenshots/gallery-board.webp" alt="Доска Calculator с задачами в трёх колонках" width="440"></a> |
 
-| Общий roadmap | Мобильный экран |
-| :---: | :---: |
-| <img src="docs/screenshots/dev-roadmap.webp" alt="Roadmap проекта" width="440"> | <img src="docs/screenshots/dev-mobile.webp" alt="Dev Center на смартфоне" width="250"> |
+### Общий roadmap
 
-*Скриншоты сделаны в работающем браузере. Каталог основан на публичном снимке GitHub, задачи и заметки — демонстрационные.*
+![Roadmap с задачами всех демонстрационных проектов](docs/screenshots/gallery-roadmap.webp)
+
+<details>
+<summary><strong>Мобильная версия — обзор и roadmap</strong></summary>
+<p align="center">
+  <a href="docs/screenshots/gallery-mobile-overview.webp"><img src="docs/screenshots/gallery-mobile-overview.webp" alt="Обзор Dev Center на смартфоне" width="250"></a>
+  <a href="docs/screenshots/gallery-mobile-roadmap.webp"><img src="docs/screenshots/gallery-mobile-roadmap.webp" alt="Roadmap Dev Center на смартфоне" width="250"></a>
+</p>
+</details>
+
+*Скриншоты сделаны в работающем браузере на одинаковых размерах окна для ПК (1440×1000) и телефона (390×844). Каталог основан на публичном снимке GitHub, задачи и заметки — демонстрационные.*
 
 ## Как пользоваться
 
